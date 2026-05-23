@@ -4,6 +4,7 @@
 #include "./include/myinclude.h"
 
 int main(){
+    printf("Version master");
     f();
     return 0;
 }
